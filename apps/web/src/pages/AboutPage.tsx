@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
-import { LandingHeader } from "../components/landing/LandingHeader";
-import { LandingFooter } from "../components/landing/LandingFooter";
+import { LandingHeader2 } from "../components/landing/LandingHeader2";
+import LandingFooter2 from "../components/landing/LandingFooter2";
 import { CornerMarks } from "../components/landing/CornerMarks";
 
 const sections = [
@@ -47,8 +47,7 @@ export function AboutPage() {
 
   return (
     <div className="bg-grain min-h-screen bg-bg text-text">
-      <LandingHeader />
-
+      <LandingHeader2 />
       <main className="mx-auto w-full max-w-[720px] px-6 py-16 md:py-24">
         <span className="rounded-full border border-border px-3 py-1 font-mono text-[11px] font-semibold tracking-[0.06em] text-text-dim">
           ABOUT BAGPACK EXCHANGE
@@ -101,7 +100,7 @@ export function AboutPage() {
         </div>
       </main>
 
-      <LandingFooter />
+      <LandingFooter2 />
     </div>
   );
 }

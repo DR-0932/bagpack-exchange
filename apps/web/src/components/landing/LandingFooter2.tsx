@@ -99,7 +99,7 @@ export default function LandingFooter2() {
 
       <div
         aria-hidden
-        className={`pointer-events-none select-none px-4 text-center font-bold leading-none tracking-tighter`}
+        className={`pointer-events-none select-none px-4 text-center font-bold leading-none tracking-tighter `}
         style={{ fontSize: "clamp(5rem, 24vw, 26rem)", marginBottom: "-0.18em" }}
       >
         Bagpack
