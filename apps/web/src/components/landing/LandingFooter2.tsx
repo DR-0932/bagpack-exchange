@@ -1,7 +1,6 @@
 // landingFooter2.tsx
 import { Link } from "react-router-dom";
 import { useAuth } from "../../context/AuthContext";
-import { useTheme } from "../../hooks/useTheme";
 
 const GITHUB_URL = "https://github.com/DR-0932/CEX-perpetual-futures-trading-platform";
 
@@ -13,7 +12,6 @@ const navLinks = [
 
 export default function LandingFooter2() {
   const { token, username, openAuthModal, logout } = useAuth();
-  const { theme } = useTheme();
 
   return (
     <footer className="relative overflow-hidden border-t border-border bg-bg text-text">
